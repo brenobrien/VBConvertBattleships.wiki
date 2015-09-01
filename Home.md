@@ -23,3 +23,4 @@ http://www.dofactory.com/reference/csharp-coding-standards
 
 ### Ideas  
 * Instructions for the user to help them play the game
+* Increase text size on main menu options
