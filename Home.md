@@ -24,3 +24,4 @@ http://www.dofactory.com/reference/csharp-coding-standards
 ### Extension and Ideas  
 * Instructions for the user to help them play the game
 * Increase text size on main menu options
+* Allow the play to rotate the ship using the arrow keys when selecting position
