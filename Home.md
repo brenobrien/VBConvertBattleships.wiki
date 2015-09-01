@@ -22,7 +22,9 @@ https://msdn.microsoft.com/en-us/library/ff926074.aspx
 http://www.dofactory.com/reference/csharp-coding-standards  
 
 ### Extension and Ideas  
-* Instructions for the user to help them play the game
-* Increase text size on main menu options
 * Allow the player to rotate the ship using the arrow keys when selecting position
 * Allow the player to make the game fullscreen
+
+(May not be correct) 
+* Instructions for the user to help them play the game
+* Increase text size on main menu options
