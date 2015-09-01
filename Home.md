@@ -11,3 +11,10 @@ Welcome to the Battleships wiki!
 * (In Game) Shots counter increases when selecting a previously selected square.    
 * High Scores are not saved and get deleted every time the game closes.     
 
+
+### Coding Standards    
+Need to discuss further as a group.    
+Should follow recommended coding standards from Microsoft if undecided.    
+  
+https://msdn.microsoft.com/en-us/library/ff926074.aspx   
+http://www.dofactory.com/reference/csharp-coding-standards    
