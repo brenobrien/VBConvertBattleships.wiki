@@ -24,7 +24,7 @@ http://www.dofactory.com/reference/csharp-coding-standards
 ### Extension and Ideas  
 * Allow the player to rotate the ship using the arrow keys when selecting position
 * Allow the player to make the game fullscreen
-* New graphics 
+* New graphics (explosion, ships, background)
 * Limit FPS (high CPU usage or other issue)
    
 (Below may not be correct) 
