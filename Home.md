@@ -11,7 +11,7 @@ Welcome to the Battleships wiki!
 * Similar mouse issues with button selection to rotate ships and start game.
 * Keyboard arrows don't behave as expected when selecting menu items (Selecting ship location) and not rotating ships (if that was the intended function)    
 * (In Game) Shots counter increases when selecting a previously selected square.    
-* High Scores are not saved and get deleted every time the game closes. (Double Check Please)    
+* High Scores are not saved and get deleted every time the game closes. 
 
 
 ### Coding Standards    
