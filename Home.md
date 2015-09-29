@@ -28,9 +28,7 @@ http://www.dofactory.com/reference/csharp-coding-standards
 * Limit FPS (high CPU usage or other issue)
 * List ships destroyed
 * Instructions/Tutorial
-* Hint button
-
-*Hint (cheat) button   
+* Hint (cheat) button   
 
 (Below may not be correct) 
 * Instructions for the user to help them play the game
