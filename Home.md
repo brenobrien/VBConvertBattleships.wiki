@@ -26,10 +26,9 @@ http://www.dofactory.com/reference/csharp-coding-standards
 * Allow the player to make the game fullscreen
 * New graphics (explosion, ships, background)
 * Limit FPS (high CPU usage or other issue)
-
-*List ships destroyed
-*Instructions/Tutorial
-*Hint button
+* List ships destroyed
+* Instructions/Tutorial
+* Hint button
 
 *Hint (cheat) button   
 
