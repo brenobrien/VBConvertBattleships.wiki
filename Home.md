@@ -28,7 +28,7 @@ http://www.dofactory.com/reference/csharp-coding-standards
 * Limit FPS (high CPU usage or other issue)
 * List ships destroyed -cross off list to let the player know what they are looking for
 * Instructions/Tutorial
-* Hint (cheat) button   
+* Hint (cheat) button -show the player the location of one of the ai ships (1 per game?) 
 
 (Below may not be correct) 
 * Instructions for the user to help them play the game
