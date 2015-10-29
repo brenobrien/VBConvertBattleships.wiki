@@ -1,0 +1,11 @@
+# Redundant files in VBConvertBattleships
+
+* FdFile.png
+* FdFolder.png
+* FileDialog_Active.png
+* FileDialog_Background.png
+* FileDialog_Inactive.png
+* FileDialog_Scroll.png
+* FileDialog_ScrollSmall.png
+* Swinburne.jpg
+* SwinGameAni.png
