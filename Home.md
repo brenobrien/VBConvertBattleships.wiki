@@ -36,7 +36,5 @@ https://msdn.microsoft.com/en-us/library/ff926074.aspx
 * List ships destroyed -cross off list to let the player know what they are looking for
 * Instructions/Tutorial
 * Hint (cheat) button -show the player the location of one of the ai ships (1 per game?) 
-
-(Below may not be correct) 
 * Instructions for the user to help them play the game
 * Increase text size on main menu options
