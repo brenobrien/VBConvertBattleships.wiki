@@ -7,25 +7,25 @@ Welcome to the Battleships wiki!
 
 
 ## Known Issues    
-* Player selection of ship location at beginning of game. -The ships get placed 2 grid spots below where the player selected. Might be the same distance from the top of the window to the top of the grid.
-* Similar mouse issues with button selection to rotate ships and start game.
-* Keyboard arrows don't behave as expected when selecting menu items (Selecting ship location) and not rotating ships (if that was the intended function)    
-* (In Game) Shots counter increases when selecting a previously selected square.    
-* High Scores are not saved and get deleted every time the game closes. 
+* Player selection of ship location at beginning of game. -The ships get placed 2 grid spots below where the player selected. Might be the same distance from the top of the window to the top of the grid.  
+* Similar mouse issues with button selection to rotate ships and start game.  
+* Keyboard arrows don't behave as expected when selecting menu items (Selecting ship location) and not rotating ships (if that was the intended function)      
+* (In Game) Shots counter increases when selecting a previously selected square.      
+* High Scores are not saved and get deleted every time the game closes.   
 
 
 ### Coding Standards    
 C# Coding Conventions  
 Layout Conventions  
-Good layout uses formatting to emphasize the structure of your code and to make the code easier to read. Microsoft examples and samples conform to the following conventions: 
-•Use the default Code Editor settings (smart indenting, four-character indents, tabs saved as spaces). For more information, see Options, Text Editor, C#, Formatting.
-•Write only one statement per line. 
-•Write only one declaration per line. 
-•If continuation lines are not indented automatically, indent them one tab stop (four spaces).
-•Add at least one blank line between method definitions and property definitions.
-•Use parentheses to make clauses in an expression apparent, as shown in the following code.
-For more details, look at the Microsoft C# Coding Conventions link below. 
-https://msdn.microsoft.com/en-us/library/ff926074.aspx   
+Good layout uses formatting to emphasize the structure of your code and to make the code easier to read.   Microsoft examples and samples conform to the following conventions:   
+•Use the default Code Editor settings (smart indenting, four-character indents, tabs saved as spaces). For more information, see Options, Text Editor, C#, Formatting.  
+•Write only one statement per line.   
+•Write only one declaration per line.   
+•If continuation lines are not indented automatically, indent them one tab stop (four spaces).  
+•Add at least one blank line between method definitions and property definitions.  
+•Use parentheses to make clauses in an expression apparent, as shown in the following code.  
+For more details, look at the Microsoft C# Coding Conventions link below.   
+https://msdn.microsoft.com/en-us/library/ff926074.aspx     
  
 
 ### Extension and Ideas  
